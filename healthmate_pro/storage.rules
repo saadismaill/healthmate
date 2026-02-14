@@ -1,0 +1,8 @@
+﻿rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    function isOwner(pathUid) { return request.auth != null && request.auth.uid == pathUid; }
+    match /users/{uid}/reports/{fileName} { allow read, write: if isOwner(uid); }
+    match /{allPaths=**} { allow read, write: if false; }
+  }
+}

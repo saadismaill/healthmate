@@ -1,0 +1,4 @@
+﻿{
+  "hosting": { "public": ".", "rewrites": [ { "source": "/api/analyze", "function": { "functionId": "analyzeReport", "region": "us-central1" } } ], "ignore": ["functions/**","firebase.json","**/.*","**/node_modules/**"] },
+  "functions": { "source": "functions" }
+}

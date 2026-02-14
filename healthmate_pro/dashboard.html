@@ -1,0 +1,42 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Dashboard  HealthMate</title>
+<link rel="stylesheet" href="./styles.css" />
+</head>
+<body class="bg">
+<header class="site-header authed">
+  <a class="brand" href="./dashboard.html"><img src="./assets/logo.svg" class="logo" alt="logo"/>HealthMate</a>
+  <nav class="nav">
+    <a href="./dashboard.html" class="nav-link active">Dashboard</a>
+    <a href="./upload.html" class="nav-link">Upload</a>
+    <a href="./vitals.html" class="nav-link">Vitals</a>
+    <button id="logoutBtn" class="btn ghost">Logout</button>
+  </nav>
+</header>
+<main class="content">
+  <section class="welcome">
+    <div class="welcome-left">
+      <div class="welcome-title">Welcome</div>
+      <div class="welcome-sub">Manage your health journey</div>
+      <div class="quick-grid">
+        <a href="./upload.html" class="quick">Upload Report</a>
+        <a href="./vitals.html" class="quick">Add Vitals</a>
+        <a href="#" class="quick disabled">Consultations</a>
+      </div>
+    </div>
+    <img src="./assets/doctor-card.svg" class="welcome-ill" alt="doctor"/>
+  </section>
+  <section class="list-card">
+    <div class="section-head">
+      <div>Timeline</div>
+    </div>
+    <div id="timeline" class="list"></div>
+  </section>
+</main>
+<script type="module" src="./scripts/init.js"></script>
+<script type="module" src="./scripts/dashboard.js"></script>
+</body>
+</html>
